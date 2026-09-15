@@ -1,1 +1,2 @@
 Welcome to the FitVision wiki!
+This page will contain the project vision, business concept, technical concept, architecture, and development plan. The content will be updated as the project requirements and technical decisions are finalized.
