@@ -8,7 +8,7 @@ The first prototype focuses on squat analysis from the side and front views. Vid
 
 Project Pages
 
-[Project Vision](https://github.com/arise-xd/FitVision/wiki/Home/Project-Vision)
+[Project Vision](https://github.com/arise-xd/FitVision/wiki/Project-Vision)
 
 [Development Board](https://github.com/users/arise-xd/projects/1)
 
