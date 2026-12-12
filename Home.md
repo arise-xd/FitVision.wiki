@@ -1,11 +1,14 @@
 ### FitVision
 
-FitVision is an application for automatic exercise technique analysis using computer vision and machine learning.
+FitVision is a university project for automatic exercise technique analysis using computer vision and machine learning.
 
-The user records or uploads an exercise video and selects the camera view. The system extracts body landmarks, detects individual repetitions, analyzes predefined technique errors, and returns feedback and recommendations.
+The user records or uploads an exercise video and selects the camera view. The system is designed to detect individual repetitions, identify predefined technique errors and provide recommendations.
 
-The first prototype focuses on squat analysis from the side and front views. Video processing is currently being developed as a local Python pipeline. The backend and mobile application will be connected after the initial processing pipeline is working.
+The current implementation supports video processing, body landmark extraction and squat repetition detection from the side view.
 
+The mobile application supports video recording, gallery selection and result visualization using mock data. The backend supports video upload preparation, task storage and message queuing.
+
+Integration between the mobile application, backend and ML service is currently in progress.
 Project Pages
 
 [Project Vision](https://github.com/arise-xd/FitVision/wiki/Project-Vision)
