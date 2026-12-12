@@ -9,10 +9,13 @@ The current implementation supports video processing, body landmark extraction a
 The mobile application supports video recording, gallery selection and result visualization using mock data. The backend supports video upload preparation, task storage and message queuing.
 
 Integration between the mobile application, backend and ML service is currently in progress.
-Project Pages
+
+### Project Pages
 
 [Project Vision](https://github.com/arise-xd/FitVision/wiki/Project-Vision)
 
 [Development Board](https://github.com/users/arise-xd/projects/1)
 
 [Repository](https://github.com/arise-xd/FitVision)
+
+[Software Requirements Specification](https://github.com/arise-xd/FitVision/blob/main/docs/SRS.md)
